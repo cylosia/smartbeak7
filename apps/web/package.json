@@ -1,7 +1,7 @@
 {
 	"dependencies": {
-		"@ai-sdk/react": "^3.0.110",
-		"@aws-sdk/client-s3": "3.1000.0",
+		"@ai-sdk/react": "^3.0.113",
+		"@aws-sdk/client-s3": "3.1001.0",
 		"@bprogress/next": "^3.2.12",
 		"@hookform/resolvers": "5.2.2",
 		"@next/third-parties": "16.1.6",
@@ -25,7 +25,7 @@
 		"@tiptap/extension-placeholder": "^3.20.0",
 		"@tiptap/react": "^3.20.0",
 		"@tiptap/starter-kit": "^3.20.0",
-		"ai": "^6.0.108",
+		"ai": "^6.0.111",
 		"better-auth": "1.5.2",
 		"boring-avatars": "^2.0.4",
 		"class-variance-authority": "^0.7.1",
