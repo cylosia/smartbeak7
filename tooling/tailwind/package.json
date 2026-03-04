@@ -1,0 +1,13 @@
+{
+	"devDependencies": {
+		"@biomejs/biome": "2.4.5",
+		"tailwindcss": "^4.2.1"
+	},
+	"main": "theme.css",
+	"name": "@repo/tailwind-config",
+	"private": true,
+	"scripts": {
+		"clean": "git clean -xdf .cache .turbo dist node_modules"
+	},
+	"version": "0.0.0"
+}

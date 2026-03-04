@@ -1,0 +1,23 @@
+{
+	"dependencies": {
+		"@ai-sdk/anthropic": "^3.0.53",
+		"@ai-sdk/openai": "^3.0.39",
+		"@ai-sdk/react": "^3.0.110",
+		"ai": "^6.0.108",
+		"openai": "^6.25.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.4.5",
+		"@repo/tsconfig": "workspace:*",
+		"@types/react": "19.2.14",
+		"typescript": "5.9.3"
+	},
+	"main": "./index.ts",
+	"name": "@repo/ai",
+	"scripts": {
+		"clean": "git clean -xdf .cache .turbo dist node_modules",
+		"type-check": "tsc --noEmit"
+	},
+	"types": "./**/.tsx",
+	"version": "0.0.0"
+}
