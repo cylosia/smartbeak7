@@ -1,10 +1,10 @@
 {
 	"dependencies": {
-		"@ai-sdk/anthropic": "^3.0.53",
-		"@ai-sdk/openai": "^3.0.39",
-		"@ai-sdk/react": "^3.0.110",
-		"ai": "^6.0.108",
-		"openai": "^6.25.0"
+		"@ai-sdk/anthropic": "^3.0.78",
+		"@ai-sdk/openai": "^3.0.64",
+		"@ai-sdk/react": "^3.0.187",
+		"ai": "^6.0.185",
+		"openai": "^6.38.0"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.4.5",
